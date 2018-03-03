@@ -4,7 +4,7 @@ First, you need to install nodejs and vue-cli so you will be able to launch the 
 
 # Prerequisites
 ## MacOSX
-`brew install node
+`brew install node<br>
 npm install --global vue-cli`
 
 ## Linux
