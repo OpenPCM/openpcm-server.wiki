@@ -3,6 +3,12 @@ The project is a maven project. Any IDE can run maven or you can use the command
 First, you need to install nodejs and vue-cli so you will be able to launch the front end application
 
 # Prerequisites
+
+##Java 9
+This project uses Spring Boot 2.0 so we can take advantage of Spring Boot 2.0
+http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html
+Eclipse Oxygen has Java 9 support: https://www.eclipse.org/oxygen/
+
 ## MacOSX
 ```
 brew install node
