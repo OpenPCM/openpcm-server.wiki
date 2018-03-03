@@ -20,7 +20,7 @@ npm install --global vue-cli
 If you do not have choco --> https://chocolatey.org/
 You must use elevated CMD (Admin mode) to run any of these commands
 ```
-choco install npm
+choco install install nodejs.install
 npm install --global vue-cli
 ```
 
