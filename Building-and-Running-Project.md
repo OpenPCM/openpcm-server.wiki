@@ -10,12 +10,14 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.h
 Eclipse Oxygen has Java 9 support: https://www.eclipse.org/oxygen/
 
 ## MacOSX
+
 ```
 brew install node
 npm install --global vue-cli
 ```
 
 ## Linux
+
 ```
 sudo apt update
 sudo apt install node
@@ -25,6 +27,7 @@ npm install --global vue-cli
 ## Windows 
 If you do not have choco --> https://chocolatey.org/
 You must use elevated CMD (Admin mode) to run any of these commands
+
 ```
 choco install install nodejs.install
 npm install --global vue-cli
@@ -36,11 +39,14 @@ mvn clean install
 
 #Running
 using the openpcm-service module, do"spring-boot:run" as maven goal
+```
 front-end: http://localhost:8080
 backend: http://localhost:14606
 backend default username: user
 backend default password: [Check your log file the password is generated on startup]
+```
 
 #Important
-Spring DevTools is on the class path, if you change the code for any of the backend or compile the front end, the application will reload. To disable this add a vm argument: -Dspring.devtools.restart.enabled=false
+Spring DevTools is on the class path, if you change the code for any of the backend or compile the front end, the application will reload. 
+To disable this add a vm argument: -Dspring.devtools.restart.enabled=false
 For now, each time the app is reloaded there will be a new password, eventually we will add user support and this will be moot.
