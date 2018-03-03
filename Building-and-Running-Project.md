@@ -4,22 +4,25 @@ First, you need to install nodejs and vue-cli so you will be able to launch the 
 
 # Prerequisites
 ## MacOSX
-`brew install node
-npm install --global vue-cli`
+```
+brew install node
+npm install --global vue-cli
+```
 
 ## Linux
-`sudo apt update
-
+```
+sudo apt update
 sudo apt install node
-
-npm install --global vue-cli`
+npm install --global vue-cli
+```
 
 ## Windows 
 If you do not have choco --> https://chocolatey.org/
 You must use elevated CMD (Admin mode) to run any of these commands
-`choco install npm
-
-npm install --global vue-cli`
+```
+choco install npm
+npm install --global vue-cli
+```
 
 # Building
 Maven install the entire project (run this goal on the parent project which will install both modules)
