@@ -37,7 +37,7 @@ npm install --global vue-cli
 Maven install the entire project (run this goal on the parent project which will install both modules)
 mvn clean install
 
-#Running
+# Running
 using the openpcm-service module, do"spring-boot:run" as maven goal
 ```
 front-end: http://localhost:8080
@@ -46,7 +46,7 @@ backend default username: user
 backend default password: [Check your log file the password is generated on startup]
 ```
 
-#Important
+# Important
 Spring DevTools is on the class path, if you change the code for any of the backend or compile the front end, the application will reload. 
 To disable this add a vm argument: -Dspring.devtools.restart.enabled=false
 For now, each time the app is reloaded there will be a new password, eventually we will add user support and this will be moot.
