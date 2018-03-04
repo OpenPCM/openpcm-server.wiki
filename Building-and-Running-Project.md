@@ -4,7 +4,7 @@ First, you need to install nodejs and vue-cli so you will be able to launch the 
 
 # Prerequisites
 
-##Java 9
+## Java 9
 This project uses Spring Boot 2.0 so we can take advantage of Spring Boot 2.0
 http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html
 Eclipse Oxygen has Java 9 support: https://www.eclipse.org/oxygen/
@@ -44,10 +44,10 @@ To run the two separately,
 Run the main Application.java in openpcm-service
 Run "npm run dev" in command prompt in "openpcm-vuejs" folder
 
-### Disadvantage to running all together is that frontend errors are not seen since the npm run dev console is hidden
+Disadvantage to running all together is that frontend errors are not seen since the npm run dev console is hidden
 
 ```
-front-end: http://localhost:8080
+frontend: http://localhost:8080
 backend: http://localhost:14606
 backend default username: user
 backend default password: [Check your log file the password is generated on startup]
