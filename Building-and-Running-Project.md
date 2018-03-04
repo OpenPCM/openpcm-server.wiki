@@ -50,6 +50,8 @@ Disadvantage to running all together is that frontend errors are not seen since 
 ```
 frontend: http://localhost:8080
 backend: http://localhost:14606
+
+Security is now disabled so skip over the below, once enabled:
 backend default username: user
 backend default password: [Check your log file the password is generated on startup]
 ```
