@@ -38,7 +38,14 @@ Maven install the entire project (run this goal on the parent project which will
 mvn clean install
 
 # Running
-using the openpcm-service module, do"spring-boot:run" as maven goal
+To run both the frontend and backend at the same time: do"spring-boot:run" as maven goal.
+
+To run the two separately, 
+Run the main Application.java in openpcm-service
+Run "npm run dev" in command prompt in "openpcm-vuejs" folder
+
+### Disadvantage to running all together is that frontend errors are not seen since the npm run dev console is hidden
+
 ```
 front-end: http://localhost:8080
 backend: http://localhost:14606
