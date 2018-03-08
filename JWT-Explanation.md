@@ -52,3 +52,5 @@ Content-Type: application/json;charset=UTF-8
 "expires_in": 300
 }
 ```
+
+Biggest thing to remember is you will always get a 401 from any protected resource if a token is not provided or if the provided token is expired.
