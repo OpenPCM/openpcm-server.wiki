@@ -1,1 +1,44 @@
-JWT is
+JWT is an industry standard RFC 7519 method for securing backend resources. The client has to request a JWT using an authentication username and password. The backend service will return a token which can be used with an HttpHeader to request access to backend resources. The token does have an expiry time and must be refreshed when it's expiry time has been reached.
+
+To get a better understand of JWT please view: https://jwt.io/
+
+Here is an example.
+
+This is a request that can be sent to the authentication end point.
+POST /authenticate/login
+Content-Type: application/json
+Cookie:JSESSIONID=E357B3D0DDF4CEF464C62911CE5AC32C
+{
+"username":"admin",
+"password":"openpcm"
+}
+
+Here is the response from backend service
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+date: Thu, 08 Mar 2018 06:41:58 GMT
+{
+"access_token":"eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZpY2UiLCJzdWIiOiJhZG1pbiIsImF1ZCI6IndlYiIsImlhdCI6MTUyMDQ5MjI2OCwiZXhwIjoxNTIwNDkyNTY4fQ.3H3E5HuUgrclE-xg1JHxoHecWnOZQF921r7lng_zF13H_BQEqe3jkzOsleUO6blqgd3lZ15FQSSlcwg3eSzmEg",
+"expires_in":300
+}
+
+Here we can see the access token that we now can use to make calls to protected resources.
+GET /api/v1/role
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZpY2UiLCJzdWIiOiJhZG1pbiIsImF1ZCI6IndlYiIsImlhdCI6MTUyMDQ5MjI2OCwiZXhwIjoxNTIwNDkyNTY4fQ.3H3E5HuUgrclE-xg1JHxoHecWnOZQF921r7lng_zF13H_BQEqe3jkzOsleUO6blqgd3lZ15FQSSlcwg3eSzmEg
+
+Here is the response since our token is valid:
+Content-type: application/json;charset=UTF-8
+[{"id":1,"name":"ROLE_ADMIN","authority":"ROLE_ADMIN"},{"id":2,"name":"ROLE_USER","authority":"ROLE_USER"}]
+
+The tokens inside OpenPCM currently expire every 5 minutes. Once 5 minutes has passed, we can request a new token from the backend server (note if we call refresh with a token that has not expired the backend service will return the same token so there is no damage done by calling refresh too early)
+POST /authenticate/refresh
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZpY2UiLCJzdWIiOiJhZG1pbiIsImF1ZCI6IndlYiIsImlhdCI6MTUyMDQ5MjI2OCwiZXhwIjoxNTIwNDkyNTY4fQ.3H3E5HuUgrclE-xg1JHxoHecWnOZQF921r7lng_zF13H_BQEqe3jkzOsleUO6blqgd3lZ15FQSSlcwg3eSzmEg
+
+The response is:
+Content-Type: application/json;charset=UTF-8
+{
+"access_token": "eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZpY2UiLCJzdWIiOiJhZG1pbiIsImF1ZCI6IndlYiIsImlhdCI6MTUyMDQ5MjM0MCwiZXhwIjoxNTIwNDkyNjQwfQ.jt-EAdWWcM_li5ek7XEXxxL1Aee_aKkVQucFMPTo9JC6TDrHV4vdIVjkvBZFzjz5MhrSKHz62TFKIxy4izRoWA",
+"expires_in": 300
+}
