@@ -7,7 +7,7 @@ OpenPCM Server runs on Java9. Here are details of how to [execute OpenPCM server
 OpenPCM Server uses JWT Tokens for authentication. If you are unfamiliar with JWT it is very easy to learn. An explanation of how [OpenPCM Server JWT] specifically works can be found here
 
 ## Rest API
-OpenPCM Server uses [Swagger] for auto-documentation of the REST API. If you would like to interface with OpenPCM Server via REST, here are all the definitions.
+OpenPCM Server uses [Swagger] for auto-documentation of the REST API. If you would like to interface with OpenPCM Server via REST, here are all the definitions. The is a security policy issue with Google Chrome, so we suggest loading the REST API docs with Firefox.
 
 [Master Branch REST API]
 
