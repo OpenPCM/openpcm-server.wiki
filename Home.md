@@ -8,7 +8,9 @@ OpenPCM Server uses JWT Tokens for authentication. If you are unfamiliar with JW
 
 ## Rest API
 OpenPCM Server uses [Swagger] for auto-documentation of the REST API. If you would like to interface with OpenPCM Server via REST, here are all the definitions.
+
 [Master Branch REST API]
+
 [Dev Branch REST API]
 
 [execute OpenPM server]: https://github.com/OpenPCM/openpcm-server/wiki/Building-and-Running-Project
