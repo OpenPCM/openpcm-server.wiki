@@ -1,1 +1,1 @@
-Welcome to the openpcm wiki!
+OpenPCM Wiki
