@@ -1,7 +1,7 @@
 # OpenPCM Wiki
 
 ## Building And Running
-OpenPCM Server runs on Java9. Here are details of how to [execute OpenPCM server].
+Here are details of how to [deploy OpenPCM server].
 
 ## JWT
 OpenPCM Server uses JWT Tokens for authentication. If you are unfamiliar with JWT it is very easy to learn. An explanation of how [OpenPCM Server JWT] specifically works can be found here
@@ -13,7 +13,7 @@ OpenPCM Server uses [Swagger] for auto-documentation of the REST API. If you wou
 
 [Dev Branch REST API]
 
-[execute OpenPCM server]: https://github.com/OpenPCM/openpcm-server/wiki/Building-and-Running-Project
+[deploy OpenPCM server]: https://github.com/OpenPCM/openpcm-server/wiki/Deployment
 [OpenPCM Server JWT]: https://github.com/OpenPCM/openpcm-server/wiki/JWT-Explanation
 [Swagger]: https://swagger.io/
 [Master Branch REST API]: http://openpcm.org:9091/job/OpenPCM_Server_Master/OpenPCM_Server_REST_API/
