@@ -17,4 +17,4 @@ OpenPCM Server uses [Swagger] for auto-documentation of the REST API. If you wou
 [OpenPCM Server JWT]: https://github.com/OpenPCM/openpcm-server/wiki/JWT-Explanation
 [Swagger]: https://swagger.io/
 [Master Branch REST API]: http://openpcm.org:9091/job/OpenPCM_Server_Master/OpenPCM_Server_REST_API/
-[Dev Branch REST API]: http://openpcm.org:9091/job/OpenPCM_Server_Dev/OpenPCM_Server_REST_API/
+[Dev Branch REST API]: http://openpcm.org:9091/job/OpenPCM_Server_Dev/OpenPCM_Server_Dev_REST_API/
