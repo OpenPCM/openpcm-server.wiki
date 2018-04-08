@@ -13,6 +13,7 @@ OpenPCM Server uses [Swagger] for auto-documentation of the REST API. This docum
 ### To view the Swagger documentation you will have to accept the custom SSL certs
 
 [Master Branch REST API]
+
 [Dev Branch REST API]
 
 [deploy OpenPCM server]: https://github.com/OpenPCM/openpcm-server/wiki/Deployment
