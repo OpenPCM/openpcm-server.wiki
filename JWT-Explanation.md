@@ -21,12 +21,38 @@ Content-Type: application/json;charset=UTF-8
 Transfer-Encoding: chunked
 date: Thu, 08 Mar 2018 06:41:58 GMT
 {
-"access_token":"eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZpY2UiLCJzdWIiOiJhZG1pbiIsImF1ZCI6IndlYiIsImlhdCI6MTUyMDQ5MjI2OCwiZXhwIjoxNTIwNDkyNTY4fQ.3H3E5HuUgrclE-xg1JHxoHecWnOZQF921r7lng_zF13H_BQEqe3jkzOsleUO6blqgd3lZ15FQSSlcwg3eSzmEg",
-"expires_in":300
+  "user": {
+    "id": 1,
+    "username": "admin",
+    "mrn": null,
+    "firstName": "Admin",
+    "lastName": "User",
+    "middleName": null,
+    "maidenName": null,
+    "gender": null,
+    "dateOfBirth": null,
+    "email": "openpcm@gmail.com",
+    "phoneNumber": null,
+    "ssn": null,
+    "enabled": true,
+    "address": null,
+    "attributes": null,
+    "roles": [
+      {
+        "id": 1,
+        "name": "ROLE_ADMIN"
+      }
+    ]
+  },
+  "token": {
+    "access_token": "eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJvcGVucGNtLXNlcnZlciIsInN1YiI6ImFkbWluIiwiYXVkIjoid2ViIiwiaWF0IjoxNTIzMjIxMTA4LCJleHAiOjE1MjMyMjE0MDh9.jDPM6ycdSJosUISQPIOwbAaYdjKUQb5nlvFfS3xaaBh4pSIvYjeL-IrN7uFw4Cw3IxCzVZtLyiqqGZ7323IkSQ",
+    "expires_in": 300
+  }
 }
 ```
 
-Here we can see the access token that we now can use to make calls to protected resources.
+Here we can see the access token that we now can use to make calls to protected resources. You also have access to the user object that is now logged in.
+
 ```
 GET /api/v1/role
 Content-Type: application/json
