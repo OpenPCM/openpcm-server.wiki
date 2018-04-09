@@ -79,7 +79,7 @@ Content-Type: application/json;charset=UTF-8
 }
 ```
 
-Exception Cases
+# Exception Cases
 
 If you attempt to make a REST call without a token to a protected resource, you will receive a 401 Unauthorized error.
 Here is the response body:
