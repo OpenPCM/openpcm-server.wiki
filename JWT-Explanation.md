@@ -79,4 +79,28 @@ Content-Type: application/json;charset=UTF-8
 }
 ```
 
-Biggest thing to remember is you will always get a 401 from any protected resource if a token is not provided or if the provided token is expired.
+Exception Cases
+
+If you attempt to make a REST call without a token to a protected resource, you will receive a 401 Unauthorized error.
+Here is the response body:
+```
+{
+  "timestamp": 1523248869229,
+  "status": 401,
+  "error": "Unauthorized",
+  "message": "Full authentication is required to access this resource",
+  "path": "/api/v1/user"
+}
+```
+
+If you attempt to make a REST call with an expired token, Spring will reject the request and will throw a 500 error. You only need to refresh the token if this happens using the above flow.
+Here is the response body:
+```
+{
+  "timestamp": 1523248647859,
+  "status": 500,
+  "error": "Internal Server Error",
+  "message": "JWT expired at 2018-04-08T23:37:17-0500. Current time: 2018-04-08T23:37:27-0500",
+  "path": "/api/v1/user"
+}
+```
