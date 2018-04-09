@@ -2,8 +2,11 @@ JWT is an industry standard RFC 7519 method for securing backend resources. The 
 
 To get a better understand of JWT please view: https://jwt.io/
 
+# Normal Workflow
+
 Here is an example.
 
+## Authentication
 This is a request that can be sent to the authentication end point.
 ```
 POST /authenticate/login
@@ -51,6 +54,7 @@ date: Thu, 08 Mar 2018 06:41:58 GMT
 }
 ```
 
+## Token Use for Protected Access
 Here we can see the access token that we now can use to make calls to protected resources. You also have access to the user object that is now logged in.
 
 ```
@@ -64,6 +68,9 @@ Here is the response since our token is valid:
 Content-type: application/json;charset=UTF-8
 [{"id":1,"name":"ROLE_ADMIN","authority":"ROLE_ADMIN"},{"id":2,"name":"ROLE_USER","authority":"ROLE_USER"}]
 ```
+
+## Refreshing Tokens
+
 The tokens inside OpenPCM currently expire every 5 minutes. Once 5 minutes has passed, we can request a new token from the backend server (note if we call refresh with a token that has not expired the backend service will return the same token so there is no damage done by calling refresh too early)
 ```
 POST /authenticate/refresh
@@ -81,7 +88,8 @@ Content-Type: application/json;charset=UTF-8
 
 # Exception Cases
 
-If you attempt to make a REST call without a token to a protected resource, you will receive a 401 Unauthorized error.
+## Unauthorized
+If you attempt to make a REST call without a token or without proper role to a protected resource, you will receive a 401 Unauthorized error.
 Here is the response body:
 ```
 {
@@ -93,6 +101,7 @@ Here is the response body:
 }
 ```
 
+## Expired
 If you attempt to make a REST call with an expired token, Spring will reject the request and will throw a 500 error. You only need to refresh the token if this happens using the above flow.
 Here is the response body:
 ```
